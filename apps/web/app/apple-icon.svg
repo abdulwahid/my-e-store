@@ -1,0 +1,16 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="180" height="180" rx="40" fill="#3B82F6"/>
+  
+  <!-- Shopping bag icon - larger version -->
+  <path d="M60 72V66C60 50.536 72.536 38 88 38H92C107.464 38 120 50.536 120 66V72" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <rect x="48" y="72" width="84" height="68" rx="12" fill="white" fill-opacity="0.2" stroke="white" stroke-width="8"/>
+  
+  <!-- Market details -->
+  <circle cx="75" cy="106" r="6" fill="white"/>
+  <circle cx="105" cy="106" r="6" fill="white"/>
+  <path d="M66 90H114" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Add Bazario "B" -->
+  <text x="90" y="130" text-anchor="middle" fill="white" font-family="system-ui, -apple-system" font-size="24" font-weight="bold">B</text>
+</svg>
